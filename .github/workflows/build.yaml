@@ -181,7 +181,7 @@ jobs:
 
     steps:
       - name: Setup melange
-        uses: rbrownwsws/setup-melange@6864bbc07c546a545e9d831536ceac6ca20c5a36 # v1.5.1
+        uses: rbrownwsws/setup-melange@8e2b63a4f8e6cbbda24ae7a2083abcc0940251c9 # v1.6.0
 
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
