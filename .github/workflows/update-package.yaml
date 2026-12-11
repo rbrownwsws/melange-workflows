@@ -108,7 +108,7 @@ jobs:
 
       - name: Compare packages
         id: diff
-        uses: rbrownwsws/diff-melange-apk@87bf77913c341e6a9e11abca41bfa9f0e25d9c5b # v1.1.16
+        uses: rbrownwsws/diff-melange-apk@d1cf6c823c0228ea2952d7d0218446f513c60620 # v1.1.18
         with:
           apk1: "${{ steps.find-packages.outputs.pkg_latest }}"
           apk2: "${{ steps.find-packages.outputs.pkg_build }}"
