@@ -41,7 +41,7 @@ jobs:
           signing-key-name: ${{ inputs.signing-key-name }}
 
       - name: Create package repo index pages
-        uses: rbrownwsws/create-melange-package-repo-index-pages@d89240f01639e884e79845806175e1efca9b6c60 # v1.0.19
+        uses: rbrownwsws/create-melange-package-repo-index-pages@6c1fa1f28a162303b45f782c76fc5a972ca0c0d9 # v1.0.21
         with:
           repo-dir: ${{ steps.create-repo.outputs.repo-dir }}
 
