@@ -31,7 +31,7 @@ jobs:
 
     steps:
       - name: Setup melange
-        uses: rbrownwsws/setup-melange@6864bbc07c546a545e9d831536ceac6ca20c5a36 # v1.5.1
+        uses: rbrownwsws/setup-melange@750fb4518207bafc400cf64a1d78dcb2e4177819 # v1.6.1
 
       - name: Create package repo
         id: create-repo
